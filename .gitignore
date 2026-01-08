@@ -1,0 +1,48 @@
+# --- JAVA / SPRING BOOT ---
+**/target/
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+**/.mvn/wrapper/
+.mtl.xml
+
+# --- FLUTTER / DART ---
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.packages
+**/generated/
+
+# --- WEB / NODE ---
+**/node_modules/
+**/dist/
+**/.env
+**/.env.local
+
+# --- ESP32 / ARDUINO / C++ ---
+**/.vscode/
+**/.pio/
+**/.piphany/
+**/cmake-build-*/
+**/*.elf
+**/*.bin
+**/*.map
+**/*.hex
+
+# --- DOCKER & INFRASTRUCTURE ---
+**/emqx-docker/data/
+**/emqx-docker/log/
+**/*.log
+
+# --- OS / IDE RÁC ---
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.iws
+.project
+.settings/
+.classpath

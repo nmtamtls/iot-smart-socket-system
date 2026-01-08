@@ -1,0 +1,66 @@
+name: do_an_iot
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  google_fonts: ^6.3.3
+  
+  # Thư viện quét mã QR
+  mobile_scanner: ^5.1.1
+
+  # THÊM THƯ VIỆN WEBSOCKET TẠI ĐÂY
+  web_socket_channel: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/intro1.png
+    - assets/intro2.png
+    - assets/intro3.png
+    - assets/card_today.png
+    - assets/bot.png
+    - assets/notifications_none_rounded.png
+    - assets/Smart1.png
+    - assets/Home2.png
+    - assets/Report1.png
+    - assets/Acc1.png
+    - assets/camera.png
+    - assets/allset.png 
+    - assets/scan.png
+    - assets/stamplamp.png
+    - assets/router.png
+    - assets/speaker.png
+    - assets/SmartV2.png
+    - assets/webcam.png  
+    - assets/DiningRoom.png
+    - assets/BedRoom.png
+    - assets/Kitchen.png
+    - assets/BathRoom.png
+    - assets/LivingRoom.png
+    - assets/Backyard.png
+    - assets/StudyRoom.png
+    - assets/AddRoom.png
+    - assets/google.png
+    - assets/apple.png
+    - assets/facebook.png
+    - assets/twitter.png
+    - assets/wifi.png
+    - assets/wifi2.png
+    - assets/TxQlITR2_400x400.png
